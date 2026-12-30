@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" role="img" aria-labelledby="t">
+  <title id="t">Built in Mumbai · C# · ASP.NET · SQL Server · PHP 8.5 · Docker</title>
+  <style>
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="899" height="71" rx="8" fill="#0c0b09" stroke="#ece5d8" stroke-opacity="0.12"/>
+  <rect x="6.500" y="6.500" width="887" height="59" rx="4" fill="none" stroke="#f5b95b" stroke-opacity="0.22"/>
+  <g fill="none" stroke="#f5b95b" stroke-opacity="0.7" stroke-width="1">
+    <path d="M40 36H140M40 31V41"/>
+    <path d="M760 36H860M860 31V41"/>
+  </g>
+  <circle cx="150" cy="36" r="2" fill="#f5b95b"/>
+  <circle cx="750" cy="36" r="2" fill="#f5b95b"/>
+  <text class="mono" x="450" y="40.500" font-size="12" letter-spacing="1" text-anchor="middle" fill="#b3a995"><tspan fill="#ece5d8">Built in Mumbai</tspan> · C# · ASP.NET · SQL Server · PHP 8.5 · Docker</text>
+</svg>

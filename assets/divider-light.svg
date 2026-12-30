@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28" role="img" aria-label="Section divider">
+  <g fill="none" stroke="#3a352d" stroke-opacity="0.4" stroke-width="1">
+    <path d="M40 14H426M474 14H860"/>
+    <path d="M40 8V20M860 8V20"/>
+    <path d="M136.500 11V17M233 11V17M329.500 11V17M570.500 11V17M667 11V17M763.500 11V17"/>
+  </g>
+  <g fill="none" stroke="#d9952f" stroke-width="1.2">
+    <path d="M450 6L458 14L450 22L442 14Z"/>
+    <path d="M430 14H436M464 14H470"/>
+  </g>
+  <circle cx="450" cy="14" r="1.8" fill="#b5452c"/>
+</svg>

@@ -1,0 +1,5 @@
+# local preview only
+preview.html
+preview-out/
+.DS_Store
+Thumbs.db

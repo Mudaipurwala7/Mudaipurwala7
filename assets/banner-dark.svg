@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-labelledby="t d">
+  <title id="t">Mohammed Udaipurwala</title>
+  <desc id="d">.NET Backend and Full-Stack Developer, Mumbai. A dark drafting desk lit by a warm hanging lamp.</desc>
+  <style>
+    .serif { font-family: Georgia, "Times New Roman", serif; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .glow { animation: breathe 7s ease-in-out infinite; }
+    @keyframes breathe { 0%, 100% { opacity: 0.68; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .glow { animation: none; opacity: 0.9; } }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="900" height="240" rx="12"/></clipPath>
+    <pattern id="minor" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#f5b95b" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <pattern id="major" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M100 0H0V100" fill="none" stroke="#f5b95b" stroke-opacity="0.16" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="reveal" cx="700" cy="90" r="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#fff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.12"/>
+    </radialGradient>
+    <mask id="lit"><rect width="900" height="240" fill="url(#reveal)"/></mask>
+    <radialGradient id="pool" cx="700" cy="84" r="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5b95b" stop-opacity="0.42"/>
+      <stop offset="0.3" stop-color="#f5b95b" stop-opacity="0.16"/>
+      <stop offset="0.7" stop-color="#f5b95b" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#f5b95b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cone" x1="0" y1="78" x2="0" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5b95b" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#f5b95b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a6a2e"/>
+      <stop offset="0.45" stop-color="#e0b866"/>
+      <stop offset="1" stop-color="#7a5c26"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="900" height="240" fill="#0c0b09"/>
+
+    <!-- blueprint grid, strongest where the lamp reaches -->
+    <g mask="url(#lit)">
+      <rect width="900" height="240" fill="url(#minor)"/>
+      <rect width="900" height="240" fill="url(#major)"/>
+    </g>
+
+    <!-- breathing lamp light -->
+    <g class="glow">
+      <rect width="900" height="240" fill="url(#pool)"/>
+      <path d="M654 78H746L818 240H582Z" fill="url(#cone)"/>
+    </g>
+
+    <!-- hanging lamp -->
+    <path d="M700 0V38" stroke="#5c5549" stroke-width="2"/>
+    <rect x="692" y="36" width="16" height="9" rx="2" fill="#3a352d"/>
+    <path d="M678 45H722L746 78H654Z" fill="url(#brass)"/>
+    <path d="M654 78H746" stroke="#f5d9a0" stroke-width="1.5"/>
+    <ellipse cx="700" cy="80" rx="15" ry="6" fill="#ffe7b3"/>
+
+    <!-- index card pinned under the lamp -->
+    <g transform="rotate(-4 700 160)">
+      <rect x="612" y="104" width="176" height="110" fill="#000" fill-opacity="0.35" transform="translate(4 6)"/>
+      <rect x="612" y="104" width="176" height="110" fill="#f4efe6"/>
+      <rect x="617" y="109" width="166" height="100" fill="none" stroke="#e4dccd" stroke-width="1"/>
+      <text class="mono" x="628" y="128" font-size="9" letter-spacing="2" fill="#5c5549">SPEC SHEET</text>
+      <path d="M628 135H772" stroke="#cfc4ae" stroke-width="1"/>
+      <text class="mono" x="628" y="152" font-size="11" fill="#3a352d">C# · ASP.NET</text>
+      <text class="mono" x="628" y="168" font-size="11" fill="#3a352d">SQL SERVER · T-SQL</text>
+      <g transform="rotate(-5 733 194)">
+        <rect x="692" y="181" width="82" height="26" fill="#f4efe6" stroke="#2f6b4f" stroke-width="1.6"/>
+        <rect x="695" y="184" width="76" height="20" fill="none" stroke="#2f6b4f" stroke-width="0.7"/>
+        <text class="mono" x="733" y="197.5" font-size="10" font-weight="700" letter-spacing="2" text-anchor="middle" fill="#2f6b4f">MUMBAI</text>
+      </g>
+      <circle cx="700" cy="109" r="4.5" fill="#b5452c"/>
+      <circle cx="698.6" cy="107.6" r="1.4" fill="#e08a72"/>
+    </g>
+
+    <!-- drafting dimension line -->
+    <g stroke="#f5b95b" stroke-opacity="0.6" stroke-width="1" fill="none">
+      <path d="M56 70H236M56 64V76M236 64V76"/>
+    </g>
+    <text class="mono" x="248" y="74" font-size="10" letter-spacing="2" fill="#f5b95b" fill-opacity="0.85">FIG. 01</text>
+
+    <text class="serif" x="54" y="127" font-size="44" fill="#ece5d8">Mohammed Udaipurwala</text>
+    <rect x="56" y="146" width="64" height="2" fill="#f5b95b"/>
+    <text class="mono" x="56" y="178" font-size="13" letter-spacing="1.2" fill="#b3a995">.NET Backend &amp; Full-Stack Developer · Mumbai</text>
+
+    <!-- crop marks -->
+    <g stroke="#ece5d8" stroke-opacity="0.28" stroke-width="1" fill="none">
+      <path d="M18 30V18H30M870 18H882V30M18 210V222H30M870 222H882V210"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="239" rx="12" fill="none" stroke="#ece5d8" stroke-opacity="0.12"/>
+</svg>
