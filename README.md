@@ -1,6 +1,8 @@
 <p align="center">
-  <a href="https://mudaipurwala.netlify.app">
+  <a href="https://mudaipurwala.netlify.app#gh-dark-mode-only">
     <img src="assets/banner-dark.svg#gh-dark-mode-only" width="900" alt="Mohammed Udaipurwala — .NET Backend &amp; Full-Stack Developer, Mumbai">
+  </a>
+  <a href="https://mudaipurwala.netlify.app#gh-light-mode-only">
     <img src="assets/banner-light.svg#gh-light-mode-only" width="900" alt="Mohammed Udaipurwala — .NET Backend &amp; Full-Stack Developer, Mumbai">
   </a>
 </p>
