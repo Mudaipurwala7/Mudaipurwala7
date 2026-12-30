@@ -1,9 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img src="./assets/banner-light.svg" width="900" alt="Mohammed Udaipurwala — .NET Backend &amp; Full-Stack Developer, Mumbai">
-  </picture>
+  <img src="assets/banner-dark.svg#gh-dark-mode-only" width="900" alt="Mohammed Udaipurwala — .NET Backend &amp; Full-Stack Developer, Mumbai">
+  <img src="assets/banner-light.svg#gh-light-mode-only" width="900" alt="Mohammed Udaipurwala — .NET Backend &amp; Full-Stack Developer, Mumbai">
 </p>
 
 <p align="center">
@@ -17,11 +14,8 @@ Backend-focused **.NET Software Developer** with 2.5 years of experience buildin
 I also build Dockerized full-stack workflows and office automation.
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
-    <img src="./assets/divider-light.svg" width="900" alt="">
-  </picture>
+  <img src="assets/divider-dark.svg#gh-dark-mode-only" width="900" alt="">
+  <img src="assets/divider-light.svg#gh-light-mode-only" width="900" alt="">
 </p>
 
 ## The Workbench
@@ -42,9 +36,6 @@ I also build Dockerized full-stack workflows and office automation.
 | **DevOps & Automation** | ![Docker](https://img.shields.io/badge/Docker-1a1713?style=flat-square) ![Apache](https://img.shields.io/badge/Apache-1a1713?style=flat-square) ![Git](https://img.shields.io/badge/Git-1a1713?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-1a1713?style=flat-square) ![Railway](https://img.shields.io/badge/Railway-1a1713?style=flat-square) ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-1a1713?style=flat-square) ![SSMS](https://img.shields.io/badge/SSMS-1a1713?style=flat-square) ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-1a1713?style=flat-square) ![Excel VBA](https://img.shields.io/badge/Excel%20VBA-1a1713?style=flat-square) |
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/colophon-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/colophon-light.svg">
-    <img src="./assets/colophon-light.svg" width="900" alt="Built in Mumbai · C# · ASP.NET · SQL Server · PHP 8.5 · Docker">
-  </picture>
+  <img src="assets/colophon-dark.svg#gh-dark-mode-only" width="900" alt="Built in Mumbai · C# · ASP.NET · SQL Server · PHP 8.5 · Docker">
+  <img src="assets/colophon-light.svg#gh-light-mode-only" width="900" alt="Built in Mumbai · C# · ASP.NET · SQL Server · PHP 8.5 · Docker">
 </p>
